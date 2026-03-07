@@ -466,11 +466,12 @@
         </div>
         <div class="form-container">
           <p class="form-header">Subscribe</p>
-          <form action="" class="footer-form">
-            <label class="form-label" for="">
+          <form action="/" class="footer-form">
+            <label class="form-label" for="user-email">
               <input
+                id="user-email"
                 class="form-input"
-                name="user_email"
+                name="user-email"
                 type="email"
                 placeholder="E-mail"
               />
@@ -496,8 +497,8 @@
         <p class="modal-window-header">
           Leave your contacts and we will call you back
         </p>
-        <form action="" class="modal-window-form">
-          <div>
+        <form action="/" class="modal-window-form">
+          <div class="modal-window-form-container">
             <label class="modal-form-label" for="user-name">Name</label>
             <div class="modal-form-input-container">
               <input
@@ -554,7 +555,7 @@
               name="user-privacy"
               type="checkbox"
               value="true"
-              class="modal-form-checkbox visually-hidden"
+              class="modal-form-checkbox-input visually-hidden"
             />
             <label for="user-privacy" class="modal-form-checkbox-label">
               <span class="modal-form-checkbox-span">

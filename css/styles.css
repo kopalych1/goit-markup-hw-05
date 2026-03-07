@@ -414,6 +414,7 @@ footer > div.container > .logo-link {
   color: #ffffff;
 }
 .footer-form {
+  display: flex;
   gap: 24px;
 }
 .fort-header {
@@ -527,6 +528,9 @@ footer > div.container > .logo-link {
   margin-bottom: 16px;
 }
 
+.modal-window-form-container {
+  margin-bottom: 8px;
+}
 .modal-form-label {
   font-size: 12px;
   line-height: 1.17;
@@ -550,6 +554,9 @@ footer > div.container > .logo-link {
 }
 .modal-form-input:focus {
   border-color: #4d5ae5;
+}
+.modal-form-input:focus + .modal-form-input-icon {
+  fill: #4d5ae5;
 }
 
 .modal-form-input-icon {
@@ -611,7 +618,7 @@ footer > div.container > .logo-link {
   justify-content: center;
   fill: transparent;
 }
-input:checked .modal-form-checkbox-span {
+.modal-form-checkbox-input:checked + .modal-form-checkbox-label .modal-form-checkbox-span {
   background-color: var(--accent-color);
   border: none;
   fill: #f4f4fd;
