@@ -619,7 +619,7 @@ footer > div.container > .logo-link {
   fill: transparent;
 }
 .modal-form-checkbox-input:checked + .modal-form-checkbox-label .modal-form-checkbox-span {
-  background-color: var(--accent-color);
+  background-color: #404bbf;
   border: none;
   fill: #f4f4fd;
 }
