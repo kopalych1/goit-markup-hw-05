@@ -555,16 +555,17 @@ footer > div.container > .logo-link {
 .modal-form-input:focus {
   border-color: #4d5ae5;
 }
-.modal-form-input:focus + .modal-form-input-icon {
-  fill: #4d5ae5;
-}
 
 .modal-form-input-icon {
+  color: #2e2f42;
   position: absolute;
   left: 16px;
   top: 50%;
   transform: translateY(-50%);
   transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.modal-form-input:focus + .modal-form-input-icon {
+  color: #4d5ae5;
 }
 .modal-form-input-icon:focus {
   fill: #4d5ae5;
@@ -618,7 +619,9 @@ footer > div.container > .logo-link {
   justify-content: center;
   fill: transparent;
 }
-.modal-form-checkbox-input:checked + .modal-form-checkbox-label .modal-form-checkbox-span {
+.modal-form-checkbox-input:checked
+  + .modal-form-checkbox-label
+  .modal-form-checkbox-span {
   background-color: #404bbf;
   border: none;
   fill: #f4f4fd;
